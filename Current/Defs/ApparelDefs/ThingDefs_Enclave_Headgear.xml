@@ -17,6 +17,7 @@
             <Cloth>15</Cloth>
         </costList>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_Enclave_Basic_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -57,6 +58,7 @@
             <Cloth>15</Cloth>
         </costList>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_Enclave_Basic_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -95,6 +97,7 @@
             <Cloth>15</Cloth>
         </costList>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_Enclave_Basic_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -138,6 +141,7 @@
             <ComponentIndustrial>2</ComponentIndustrial>
         </costList>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_Enclave_Advanced_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>5</Crafting>

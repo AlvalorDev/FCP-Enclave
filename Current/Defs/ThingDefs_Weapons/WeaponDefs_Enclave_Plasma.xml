@@ -27,6 +27,7 @@
             <RangedWeapon_Cooldown>0.9</RangedWeapon_Cooldown>
         </statBases>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_Enclave_Advanced_Plasma_Weapons</researchPrerequisite>
             <skillRequirements>
                 <Crafting>9</Crafting>
@@ -45,7 +46,7 @@
             <li>RewardStandardLowFreq</li>
             <li>RewardStandardQualitySuper</li>
         </thingSetMakerTags>
-        <weaponTags>
+        <weaponTags Inherit="False">
             <li>FCP_Enclave_Weapon</li>
         </weaponTags>
         <weaponClasses>
@@ -118,6 +119,7 @@
             <RangedWeapon_Cooldown>1.3</RangedWeapon_Cooldown>
         </statBases>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_Enclave_Advanced_Plasma_Weapons</researchPrerequisite>
             <skillRequirements>
                 <Crafting>10</Crafting>
@@ -136,7 +138,7 @@
             <li>RewardStandardLowFreq</li>
             <li>RewardStandardQualitySuper</li>
         </thingSetMakerTags>
-        <weaponTags>
+        <weaponTags Inherit="False">
             <li>FCP_Enclave_Weapon</li>
         </weaponTags>
         <weaponClasses>
@@ -207,6 +209,7 @@
             <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
         </statBases>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_Enclave_Advanced_Plasma_Weapons</researchPrerequisite>
             <skillRequirements>
                 <Crafting>10</Crafting>
@@ -225,7 +228,7 @@
             <li>RewardStandardLowFreq</li>
             <li>RewardStandardQualitySuper</li>
         </thingSetMakerTags>
-        <weaponTags>
+        <weaponTags Inherit="False">
             <li>FCP_Enclave_Weapon</li>
         </weaponTags>
         <weaponClasses>
@@ -301,6 +304,7 @@
             <AimingDelayFactor>-0.15</AimingDelayFactor>
         </equippedStatOffsets>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_Enclave_Advanced_Plasma_Weapons</researchPrerequisite>
             <skillRequirements>
                 <Crafting>12</Crafting>
@@ -320,7 +324,7 @@
             <li>RewardStandardLowFreq</li>
             <li>RewardStandardQualitySuper</li>
         </thingSetMakerTags>
-        <weaponTags>
+        <weaponTags Inherit="False">
             <li>FCP_Enclave_Weapon</li>
         </weaponTags>
         <weaponClasses>
@@ -391,6 +395,7 @@
             <RangedWeapon_Cooldown>3.0</RangedWeapon_Cooldown>
         </statBases>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_Enclave_Advanced_Plasma_Weapons</researchPrerequisite>
             <skillRequirements>
                 <Crafting>12</Crafting>
@@ -410,7 +415,7 @@
             <li>RewardStandardLowFreq</li>
             <li>RewardStandardQualitySuper</li>
         </thingSetMakerTags>
-        <weaponTags>
+        <weaponTags Inherit="False">
             <li>FCP_Enclave_Weapon</li>
             <li>FCP_Enclave_Heavy_Weapon</li>
         </weaponTags>

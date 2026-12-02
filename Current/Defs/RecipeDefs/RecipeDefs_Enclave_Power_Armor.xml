@@ -14,6 +14,7 @@
         <effectWorking>Smith</effectWorking>
         <soundWorking>Recipe_Machining</soundWorking>
         <workAmount>45000</workAmount>
+        <workSkill>Crafting</workSkill>
         <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
         <ingredients>
             <li>
@@ -79,6 +80,7 @@
         <effectWorking>Smith</effectWorking>
         <soundWorking>Recipe_Machining</soundWorking>
         <workAmount>50000</workAmount>
+        <workSkill>Crafting</workSkill>
         <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
         <ingredients>
             <li>
