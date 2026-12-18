@@ -139,6 +139,7 @@
                 </disallowedStrategies>
                 <options>
                     <FCP_Pawnkind_Enclave_Power_Armor_Trooper>10</FCP_Pawnkind_Enclave_Power_Armor_Trooper>
+                    <FCP_Pawnkind_Enclave_Airborne_Trooper>0.5</FCP_Pawnkind_Enclave_Airborne_Trooper>
                 </options>
                 <characterDefs>
                     <li>FCP_Character_Enclave_Captain_Moreau</li>
