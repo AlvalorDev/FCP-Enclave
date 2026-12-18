@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingDef ParentName="FCP_Gun_Wattz_Laser_Base">
+        <defName>FCP_Gun_Wattz_Laser_Enclave</defName>
+        <label>Enclave Wattz Marksman Laser Rifle</label>
+        <graphicData>
+            <texPath>Things/Items/Weapons/FCP_Gun_Wattz_Laser_Enclave</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(1.2, 1.2)</drawSize>
+        </graphicData>
+        <weaponTags Inherit="False">
+            <li>FCP_Enclave_Weapon</li>
+        </weaponTags>
+    </ThingDef>
+    <ThingDef ParentName="FCP_Gun_Wattz_Laser_Auto_Base">
+        <defName>FCP_Gun_Wattz_Laser_Auto_Enclave</defName>
+        <label>Enclave Wattz Automatic Laser Rifle</label>
+        <graphicData>
+            <texPath>Things/Items/Weapons/FCP_Gun_Wattz_Laser_Auto_Enclave</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(1.2, 1.2)</drawSize>
+        </graphicData>
+        <weaponTags Inherit="False">
+            <li>FCP_Enclave_Weapon</li>
+        </weaponTags>
+    </ThingDef>
+</Defs>

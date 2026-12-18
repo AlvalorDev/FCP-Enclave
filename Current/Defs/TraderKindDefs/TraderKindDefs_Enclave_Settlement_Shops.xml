@@ -88,6 +88,14 @@
                 <tag>FCP_Energy_Weapon</tag>
             </li>
             <li Class="StockGenerator_BuyExpensiveSimple" />
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.EnergyWeapons">
+                <thingDef>FCP_Gun_Wattz_Laser_Enclave</thingDef>
+                <countRange>0~1</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.EnergyWeapons">
+                <thingDef>FCP_Gun_Wattz_Laser_Auto_Enclave</thingDef>
+                <countRange>0~1</countRange>
+            </li>
 
         </stockGenerators>
     </TraderKindDef>
@@ -506,6 +514,14 @@
                 <tag>FCP_Energy_Weapon</tag>
             </li>
             <li Class="StockGenerator_BuyExpensiveSimple" />
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.EnergyWeapons">
+                <thingDef>FCP_Gun_Wattz_Laser_Enclave</thingDef>
+                <countRange>0~1</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.EnergyWeapons">
+                <thingDef>FCP_Gun_Wattz_Laser_Auto_Enclave</thingDef>
+                <countRange>0~1</countRange>
+            </li>
 
         </stockGenerators>
     </TraderKindDef>
