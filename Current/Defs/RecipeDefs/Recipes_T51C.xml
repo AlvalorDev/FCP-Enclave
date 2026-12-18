@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <RecipeDef MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Paint_Apparel_Power_Armor_T51CArmor_Enclave</defName>
+        <label>apply Enclave paint to T-51C Air Force Power Armor</label>
+        <description>Apply Enclave paint to T-51C Air Force Power Armor.</description>
+        <jobString>Painting T-51C Air Force Power Armor.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T51CArmor</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_Power_Armor_T51CArmor</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <FCP_Apparel_Power_Armor_T51CArmor_Enclave>1</FCP_Apparel_Power_Armor_T51CArmor_Enclave>
+        </products>
+        <recipeUsers>
+            <li>FCP_Building_PowerArmorStation</li>
+        </recipeUsers>
+    </RecipeDef>
+    <RecipeDef MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Paint_Apparel_Power_Armor_T51CArmor_Enclave_Restore_Original</defName>
+        <label>strip Enclave paint from T-51C Air Force Power Armor</label>
+        <description>Strip Enclave paint from T-51C Air Force Power Armor.</description>
+        <jobString>Restoring T-51C Air Force Power Armor.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T51CArmor_Enclave</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_Power_Armor_T51CArmor_Enclave</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <FCP_Apparel_Power_Armor_T51CArmor>1</FCP_Apparel_Power_Armor_T51CArmor>
+        </products>
+        <recipeUsers>
+            <li>FCP_Building_PowerArmorStation</li>
+        </recipeUsers>
+    </RecipeDef>
+    <RecipeDef MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Paint_Apparel_Power_Armor_T51C_Helmet_Enclave</defName>
+        <label>apply Enclave paint to T-51C Air Force Power Armor Helmet</label>
+        <description>Apply Enclave paint to T-51C Air Force Power Armor Helmet.</description>
+        <jobString>Painting T-51C Air Force Power Armor Helmet.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T51C_Helmet</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_Power_Armor_T51C_Helmet</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <FCP_Apparel_Power_Armor_T51C_Helmet_Enclave>1</FCP_Apparel_Power_Armor_T51C_Helmet_Enclave>
+        </products>
+        <recipeUsers>
+            <li>FCP_Building_PowerArmorStation</li>
+        </recipeUsers>
+    </RecipeDef>
+    <RecipeDef MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Paint_Apparel_Power_Armor_T51C_Helmet_Enclave_Restore_Original</defName>
+        <label>strip Enclave paint from T-51C Air Force Power Armor Helmet</label>
+        <description>Strip Enclave paint from T-51C Air Force Power Armor Helmet.</description>
+        <jobString>Restoring T-51C Air Force Power Armor Helmet.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T51C_Helmet_Enclave</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_Power_Armor_T51C_Helmet_Enclave</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <FCP_Apparel_Power_Armor_T51C_Helmet>1</FCP_Apparel_Power_Armor_T51C_Helmet>
+        </products>
+        <recipeUsers>
+            <li>FCP_Building_PowerArmorStation</li>
+        </recipeUsers>
+    </RecipeDef>
+</Defs>
